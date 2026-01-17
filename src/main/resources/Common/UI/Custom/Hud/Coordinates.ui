@@ -1,0 +1,13 @@
+Group #Panel {
+  Anchor: (Top: 10, Left: 20, Height: 30, Width: 250);
+  Background: #00000080;
+  Padding: (Horizontal: 8, Vertical: 5);
+  Label #Label {
+    Text: "";
+    Style: (
+      FontSize: 14,
+      Alignment: Center
+    );
+    Anchor: (Left: 0, Vertical: 0);
+  }
+}

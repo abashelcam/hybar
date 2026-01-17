@@ -1,0 +1,20 @@
+{
+  "Group": "me.abashelcam",
+  "Name": "hybar",
+  "Version": "1.0.0",
+  "Description": "A bar that shows the player's position (x, y, z).",
+  "Authors": [
+    {
+      "Name": "abashelcam"
+    }
+  ],
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hytale:EntityModule": "*",
+    "Hytale:AssetModule": "*"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "me.abashelcam.hybar.Main",
+  "IncludesAssetPack": true
+}
